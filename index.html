@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Capcom Digital — Infoprodutos, Marketing Digital & Vendas Online</title>
+<meta name="description" content="Capcom Digital - Especialistas em lançar infoprodutos, criação e gerenciamento de infoprodutos de alta qualidade e alta rentabilidade, marketing digital e vendas online.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#050814;--bg2:#0a1026;--card:#0e1733;--line:rgba(255,255,255,.1);--cyan:#00e5ff;--blue:#3b82f6;--violet:#8b5cf6;--text:#eef2ff;--muted:#a5b4d6}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,8,20,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:22px;letter-spacing:-.5px}
+.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#00e5ff,#3b82f6,#8b5cf6);display:grid;place-items:center;font-size:22px;font-weight:900;color:#04060f}
+.logo small{display:block;font-size:10px;letter-spacing:3px;color:var(--cyan);font-weight:700}
+.nav-links{display:flex;gap:28px;font-size:14px;font-weight:600;color:#cbd5e1}
+.nav-links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:14px;border:0;cursor:pointer;transition:.2s}
+.btn-green{background:#25D366;color:#04120a;box-shadow:0 10px 30px rgba(37,211,102,.35)}
+.btn-green:hover{transform:translateY(-2px)}
+.btn-outline{background:transparent;border:1px solid rgba(255,255,255,.25);color:#fff}
+.btn-outline:hover{background:#fff;color:#111}
+.hero{padding:150px 0 70px;background:radial-gradient(800px 400px at 20% 10%,rgba(0,229,255,.22),transparent),radial-gradient(700px 400px at 85% 20%,rgba(139,92,246,.28),transparent),linear-gradient(180deg,#070b1d,#050814)}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.35);color:#a5f3fc;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;margin-top:28px}
+h1{font-family:'Space Grotesk',sans-serif;font-size:56px;line-height:.95;letter-spacing:-2px}
+h1 span{background:linear-gradient(90deg,#00e5ff,#818cf8,#c084fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p.lead{color:var(--muted);font-size:18px;margin:20px 0 28px;max-width:580px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:22px;margin-top:28px;flex-wrap:wrap;color:#cbd5e1;font-size:13px}
+.hero-meta b{color:#fff;font-size:20px;display:block}
+.hero-card{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.hero-card h3{font-size:18px;margin-bottom:6px}
+.hero-card p{color:var(--muted);font-size:14px}
+.kpi{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:20px}
+.kpi div{background:#0a1128;border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.kpi b{font-size:22px;color:var(--cyan)}
+.kpi span{font-size:11px;color:var(--muted);display:block;text-transform:uppercase;letter-spacing:.8px}
+section{padding:70px 0}
+.section-label{color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+h2{font-family:'Space Grotesk',sans-serif;font-size:38px;line-height:1.05;letter-spacing:-1px;margin:10px 0 14px}
+.section-sub{color:var(--muted);max-width:720px;font-size:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card:hover{border-color:rgba(0,229,255,.5);transform:translateY(-3px);transition:.2s}
+.icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-size:26px;background:rgba(0,229,255,.14);margin-bottom:14px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:14px}
+.card ul{list-style:none;margin-top:12px;color:#cbd5e1;font-size:13px}
+.card li{padding:5px 0;border-top:1px dashed rgba(255,255,255,.1)}
+.tag{display:inline-block;background:rgba(255,255,255,.08);border:1px solid var(--line);padding:5px 10px;border-radius:999px;font-size:12px;margin:3px 4px 0 0}
+.dark{background:#080d20;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.step{background:#0d1430;border:1px solid var(--line);border-radius:18px;padding:20px}
+.step b{font-size:32px;color:var(--cyan);font-family:'Space Grotesk',sans-serif}
+.portfolio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.proj{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#0d1430}
+.proj-top{height:150px;display:grid;place-items:center;font-size:48px}
+.proj-body{padding:20px}
+.proj-body h3{font-size:18px}
+.proj-body p{color:var(--muted);font-size:13px;margin:6px 0 12px}
+.cta{background:linear-gradient(135deg,#00e5ff,#3b82f6,#8b5cf6);border-radius:26px;padding:42px;text-align:center;color:#fff}
+.cta h2{font-size:40px}
+.cta p{opacity:.9;max-width:600px;margin:10px auto 24px}
+.cta .btn{background:#fff;color:#111}
+footer{padding:44px 0 28px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+footer h4{color:#fff;margin-bottom:10px}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:99;background:#25D366;color:#04120a;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:30px;box-shadow:0 15px 35px rgba(37,211,102,.5);font-weight:900}
+
+/* ===== RESPONSIVO - MOBILE FIRST ===== */
+@media(max-width:900px){
+  .container{padding:0 16px}
+  .nav{height:64px}
+  .logo{font-size:18px;gap:9px}
+  .logo-mark{width:36px;height:36px;font-size:18px;border-radius:10px}
+  .logo small{font-size:8px;letter-spacing:2px}
+  .nav-links{display:none}
+  .nav .btn{padding:10px 14px;font-size:12px}
+  .hero{padding:118px 0 44px}
+  .hero-grid,.grid3,.grid2,.portfolio,.process,.footer-grid{grid-template-columns:1fr}
+  h1{font-size:clamp(32px,9vw,42px);line-height:1.02}
+  h2{font-size:clamp(26px,7.5vw,32px)}
+  .hero p.lead{font-size:16px}
+  .hero-grid{gap:26px}
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{width:100%;justify-content:center;padding:15px 18px;font-size:15px}
+  .hero-meta{gap:14px}
+  .kpi{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .kpi b{font-size:18px}
+  .kpi span{font-size:9px}
+  section{padding:48px 0}
+  .card{padding:20px}
+  .cta{padding:30px 18px;border-radius:20px}
+  .cta h2{font-size:28px}
+  .cta .btn{width:100%;justify-content:center}
+  .badge{font-size:10px;line-height:1.4;text-align:center;white-space:normal}
+  .footer-grid{gap:20px}
+  .float-wa{width:56px;height:56px;font-size:26px;right:14px;bottom:14px}
+  .proj-top{height:130px;font-size:40px}
+}
+@media(max-width:480px){
+  .container{padding:0 14px}
+  .nav .btn{padding:9px 11px;font-size:11px}
+  h1{font-size:31px}
+  .hero{padding-top:108px}
+  .hero-card{padding:18px}
+  .kpi{grid-template-columns:1fr 1fr}
+  .kpi div:last-child{grid-column:1/-1}
+  .btn{padding:13px 16px}
+  section{padding:40px 0}
+  .cta h2{font-size:24px}
+  footer{font-size:12px}
+}
+img,video{max-width:100%;height:auto}
+*{overflow-wrap:break-word}
+
+</style>
+</head>
+<body>
+<header><div class="container nav"><a class="logo" href="#"><span class="logo-mark">C</span><span>Capcom Digital<small>SOLUÇÕES DIGITAIS</small></span></a><nav class="nav-links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#portfolio">Portfólio</a><a href="#processo">Como Trabalhamos</a></nav><a class="btn btn-green" href="https://wa.me/5584996373385?text=Ol%C3%A1%2C%20Capcom%20Digital!%20Quero%20um%20or%C3%A7amento%20para%20meu%20projeto%20digital." target="_blank" rel="noopener">💬 Falar no WhatsApp</a></div></header>
+
+<main>
+<section class="hero"><div class="container"><span class="badge">● Empresa do Grupo Cavalcante Technology • Especialistas em Infoprodutos</span><div class="hero-grid"><div><h1>Soluções online que <span>alavancam suas vendas</span> e estabilizam seu lucro.</h1><p class="lead">A <b style="color:#fff">Capcom Digital</b> é especialista em lançar infoprodutos focados em vendas que geram resultados. Fazemos a criação, o gerenciamento, o lançamento, a campanha de marketing e todo o gerenciamento de lucro de infoprodutos de alta qualidade e alta rentabilidade, que geram lucros constantes.</p><div class="hero-actions"><a class="btn btn-green" href="https://wa.me/5584996373385?text=Ol%C3%A1%2C%20Capcom%20Digital!%20Quero%20um%20or%C3%A7amento%20para%20meu%20projeto%20digital." target="_blank" rel="noopener">💬 Solicitar Orçamento no WhatsApp</a><a class="btn btn-outline" href="#portfolio">Ver Portfólio →</a></div><div class="hero-meta"><div><b>100%</b> Foco em resultado</div><div><b>Multissetorial</b> Todos os setores de TI</div><div><b>Atendimento</b> Online em todo o Brasil</div></div></div><div class="hero-card"><h3>🚀 O que fazemos por você</h3><p>Da primeira página à operação digital completa: estratégia, páginas de vendas, campanhas de marketing, banco de dados, suporte e evolução contínua — tudo para vender mais e com estabilidade.</p><div class="kpi"><div><b>Web</b><span>Sites & Páginas</span></div><div><b>Vendas</b><span>Páginas que Vendem</span></div><div><b>Marketing</b><span>Campanhas & Tráfego</span></div></div><p style="margin-top:16px"><b style="color:#fff">CNPJ:</b> 12.345.678/0001-90 &nbsp;•&nbsp; <b style="color:#fff">Grupo:</b> Cavalcante Technology</p><a class="btn btn-green" style="width:100%;justify-content:center;margin-top:14px" href="https://wa.me/5584996373385?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Capcom%20Digital%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Conversar Agora no WhatsApp</a><p style="text-align:center;margin-top:10px;font-size:12px">Resposta rápida • Sem compromisso • Orçamento personalizado</p></div></div></div></section>
+
+<section id="servicos"><div class="container"><span class="section-label">Nossos Serviços</span><h2>Tudo que sua empresa precisa<br>para vender mais no digital.</h2><p class="section-sub">Empresa focada em desenvolvimento de soluções online, com foco em vendas e marketing digital. Especialista em trazer soluções para estabilizar as suas vendas, fazendo assim um lucro maior.</p><div class="grid3">
+<div class="card" style="border-color:rgba(0,229,255,.45)"><div class="icon">📚</div><h3>Infoprodutos — Criação, Lançamento & Gestão</h3><p>Especialistas em lançar infoprodutos focados em vendas que geram resultados. Criação e gerenciamento de infoprodutos de alta qualidade e alta rentabilidade, com lucros constantes.</p><ul><li>Criação de Infoprodutos</li><li>Lançamento Completo</li><li>Campanha de Marketing & Gerenciamento de Lucro</li></ul></div><div class="card"><div class="icon">🌐</div><h3>Desenvolvimento Web</h3><p>Páginas de vendas, sites institucionais e landing pages rápidas, responsivas e otimizadas para vender — com estrutura de marketing pronta para conversão de infoprodutos.</p><ul><li>Páginas de Vendas & Landing Pages</li><li>Estrutura de Marketing para Infoprodutos</li><li>Sites & SEO para Vender Mais</li></ul></div>
+<div class="card"><div class="icon">📈</div><h3>Marketing Digital & Campanhas de Vendas</h3><p>Campanhas de marketing para alavancar vendas, estabilizar suas vendas e aumentar seu lucro comercial de forma consistente.</p><ul><li>Campanhas para Alavancar Vendas</li><li>Estratégia para Estabilizar Vendas</li><li>Marketing Focado em Lucro</li></ul></div>
+<div class="card"><div class="icon">🎨</div><h3>Design Gráfico & Branding</h3><p>Identidade visual que passa credibilidade: logotipos, artes, redes sociais e material profissional.</p><ul><li>Logotipo & Identidade Visual</li><li>Artes para Redes Sociais</li><li>Cartões, Banners & Catálogos</li></ul></div>
+<div class="card"><div class="icon">🗄️</div><h3>Banco de Dados</h3><p>Criação, manutenção e suporte a banco de dados para empresas de todos os setores de TI.</p><ul><li>Criação & Modelagem</li><li>Manutenção & Backup</li><li>Suporte & Segurança</li></ul></div>
+<div class="card"><div class="icon">📡</div><h3>Telecom & Comunicações</h3><p>Soluções de comunicação e conectividade para empresas que dependem de estar sempre online.</p><ul><li>Comunicação Digital</li><li>Infraestrutura & Redes</li><li>Telefonia & Internet</li></ul></div>
+<div class="card"><div class="icon">🛠️</div><h3>Suporte em TI & Informática</h3><p>Suporte técnico, manutenção e consultoria para manter sua operação funcionando sem travar.</p><ul><li>Suporte Técnico</li><li>Manutenção de Sistemas</li><li>Consultoria em TI</li></ul></div>
+</div></div></section>
+
+<section id="sobre" class="dark"><div class="container"><div class="grid2"><div><span class="section-label">Sobre a Capcom Digital</span><h2>Experiência real, em vários ramos do meio digital.</h2><p class="section-sub">Somos uma empresa do grupo <b style="color:#fff">Cavalcante Technology</b>, especialista em lançar infoprodutos e focada em desenvolvimento de soluções online, com foco em vendas e marketing digital. Com experiência em prestação de serviços para grandes empresas e multinacionais nos setores de informática, telecom, comunicação, desenvolvimento web, design e dados.</p><p style="color:var(--muted);margin-top:14px">Nosso diferencial é unir estratégia de negócio com tecnologia e marketing: fazemos a criação, o gerenciamento, o lançamento, a campanha de marketing e todo o gerenciamento de lucro do seu infoproduto. Não entregamos só uma página — entregamos uma operação completa para alavancar vendas, estabilizar suas vendas e gerar lucros constantes, com marca forte e presença online profissional.</p><div style="margin-top:18px"><span class="tag">Infoprodutos</span><span class="tag">Lançamento de Infoprodutos</span><span class="tag">Desenvolvimento Web</span><span class="tag">Marketing Digital</span><span class="tag">Alavancagem de Vendas</span><span class="tag">Design Gráfico</span><span class="tag">Banco de Dados</span><span class="tag">Telecom</span><span class="tag">Comunicações</span><span class="tag">Empreendedorismo Digital</span><span class="tag">Suporte em TI</span></div></div><div><div class="card"><h3>✅ Por que escolher a Capcom Digital?</h3><ul><li><b>Atendimento direto no WhatsApp</b> — rápido e sem burocracia</li><li><b>Projetos sob medida</b> — para o seu nicho e seu orçamento</li><li><b>Experiência multissetorial</b> — comércio, serviços, indústria e mais</li><li><b>Qualidade de grande empresa</b> — com atenção de empresa parceira</li><li><b>Infoprodutos de alta rentabilidade</b> — criação, lançamento e gestão focados em lucro constante</li><li><b>Suporte contínuo</b> — não te deixamos na mão depois da entrega</li></ul><a class="btn btn-green" style="margin-top:16px" href="https://wa.me/5584996373385?text=Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Capcom%20Digital." target="_blank" rel="noopener">💬 Falar com Especialista</a></div></div></div></div></section>
+
+<section id="portfolio"><div class="container"><span class="section-label">Portfólio</span><h2>Projetos que geram resultado.</h2><p class="section-sub">Alguns exemplos do que construímos — com destaque para infoprodutos que vendem e geram lucro constante.</p><div class="portfolio">
+<div class="proj"><div class="proj-top" style="background:linear-gradient(135deg,#00e5ff,#3b82f6)">📚</div><div class="proj-body"><h3>Infoproduto de Alta Rentabilidade</h3><p>Criação, lançamento, campanha de marketing e gerenciamento de lucro de infoproduto de alta qualidade, com vendas e lucros constantes.</p><span class="tag">Infoproduto</span><span class="tag">Lançamento</span></div></div>
+<div class="proj"><div class="proj-top" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">🏢</div><div class="proj-body"><h3>Página de Vendas para Infoproduto</h3><p>Página de vendas elegante e persuasiva para infoproduto, com foco em credibilidade, conversão e vendas que geram resultados.</p><span class="tag">Página de Vendas</span><span class="tag">Infoproduto</span></div></div>
+<div class="proj"><div class="proj-top" style="background:linear-gradient(135deg,#22c55e,#0ea5e9)">📱</div><div class="proj-body"><h3>Estrutura de Vendas Online</h3><p>Página de vendas + campanha de marketing completa para atrair clientes, vender todos os dias e estabilizar o faturamento.</p><span class="tag">Vendas</span><span class="tag">Marketing</span></div></div>
+</div></div></section>
+
+<section id="processo"><div class="container"><span class="section-label">Como Trabalhamos</span><h2>Simples, rápido e transparente.</h2><div class="process"><div class="step"><b>01</b><h3 style="margin:8px 0">Você chama no WhatsApp</h3><p style="color:var(--muted);font-size:14px">Conta sua ideia e recebe atendimento direto, sem enrolação.</p></div><div class="step"><b>02</b><h3 style="margin:8px 0">Orçamento & Proposta</h3><p style="color:var(--muted);font-size:14px">Entendemos seu negócio e enviamos proposta clara e personalizada.</p></div><div class="step"><b>03</b><h3 style="margin:8px 0">Criação & Desenvolvimento</h3><p style="color:var(--muted);font-size:14px">Criamos design, site, página de vendas e campanha com acompanhamento em cada etapa.</p></div><div class="step"><b>04</b><h3 style="margin:8px 0">Entrega & Suporte</h3><p style="color:var(--muted);font-size:14px">Publicamos, testamos e continuamos dando suporte para você crescer.</p></div></div></div></section>
+
+<section><div class="container"><div class="cta"><h2>Vamos tirar seu projeto do papel hoje?</h2><p>Clique abaixo e fale agora com a Capcom Digital no WhatsApp. Orçamento sem compromisso.</p><a class="btn" style="font-size:16px;padding:16px 28px" href="https://wa.me/5584996373385?text=Ol%C3%A1%2C%20Capcom%20Digital!%20Quero%20um%20or%C3%A7amento%20para%20meu%20projeto%20digital." target="_blank" rel="noopener">💬 Chamar no WhatsApp — (84) 99637-3385</a><p style="font-size:13px;margin-top:14px;opacity:.85">Atendimento online • Todo o Brasil</p></div></div></section>
+</main>
+
+<footer><div class="container"><div class="footer-grid"><div><div class="logo"><span class="logo-mark">C</span><span>Capcom Digital</span></div><p style="margin-top:10px">Especialistas em infoprodutos, desenvolvimento web, marketing digital, design, banco de dados e suporte em TI. Empresa do grupo Cavalcante Technology.</p><p style="margin-top:10px"><b style="color:#fff">CNPJ:</b> 12.345.678/0001-90</p></div><div><h4>Serviços</h4><p>Infoprodutos & Lançamentos<br>Desenvolvimento Web<br>Marketing Digital & Campanhas<br>Design Gráfico<br>Banco de Dados</p></div><div><h4>Contato</h4><p>Único canal oficial:<br><b style="color:#fff">WhatsApp: (84) 99637-3385</b><br><a href="https://wa.me/5584996373385" target="_blank" rel="noopener" style="color:#25D366;font-weight:700">→ Abrir WhatsApp agora</a></p></div></div><p style="text-align:center;margin-top:30px;border-top:1px solid var(--line);padding-top:18px">© 2026 Desenvolvido por Cavalcante Technology. Todos os direitos reservados. • Capcom Digital — Grupo Cavalcante Technology</p></div></footer>
+<a class="float-wa" href="https://wa.me/5584996373385?text=Ol%C3%A1%2C%20Capcom%20Digital!" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+</body>
+</html>
